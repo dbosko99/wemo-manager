@@ -1,0 +1,6 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"><s:Body>
+<u:GetHKSetupInfoResponse xmlns:u="urn:Belkin:service:basicevent:1">
+<HKSetupKey>X-HM://005JZ89JIAB12</HKSetupKey>
+<HKSetupCode>123-45-678</HKSetupCode>
+</u:GetHKSetupInfoResponse>
+</s:Body> </s:Envelope>

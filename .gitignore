@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Swift / builds (see also mac/.gitignore)
+.build/
+.swiftpm/
+dist/
+
+# macOS
+.DS_Store
+
+# Never commit personal data or backups
+*.wemobackup
+registry*.json
+activity.log
+auto-backup.json
+
+# Personal drafts
+reddit/

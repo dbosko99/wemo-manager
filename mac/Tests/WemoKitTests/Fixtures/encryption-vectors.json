@@ -1,0 +1,422 @@
+[
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "password1",
+  "method": 1,
+  "addLengths": true,
+  "expected": "l4zZLwuIPN0xPq7zqSp4Hg==1809"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "password1",
+  "method": 1,
+  "addLengths": false,
+  "expected": "l4zZLwuIPN0xPq7zqSp4Hg=="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "password1",
+  "method": 2,
+  "addLengths": true,
+  "expected": "Vqh9mVw0s8ut+bhkFpuxtQ==1809"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "password1",
+  "method": 2,
+  "addLengths": false,
+  "expected": "Vqh9mVw0s8ut+bhkFpuxtQ=="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "password1",
+  "method": 3,
+  "addLengths": true,
+  "expected": "z0FHmJVM5juIp5S+llP16A==1809"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "password1",
+  "method": 3,
+  "addLengths": false,
+  "expected": "z0FHmJVM5juIp5S+llP16A=="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "correct horse battery staple",
+  "method": 1,
+  "addLengths": true,
+  "expected": "zHhaBrmIhPKLNmOc5KYpLAKLkWmiTjtVB1lrVBtU39o=2c1c"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "correct horse battery staple",
+  "method": 1,
+  "addLengths": false,
+  "expected": "zHhaBrmIhPKLNmOc5KYpLAKLkWmiTjtVB1lrVBtU39o="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "correct horse battery staple",
+  "method": 2,
+  "addLengths": true,
+  "expected": "N+tStH1ACSL6jkhpgsb5mQRaWwIO6PwEVBWvoB+xJ78=2c1c"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "correct horse battery staple",
+  "method": 2,
+  "addLengths": false,
+  "expected": "N+tStH1ACSL6jkhpgsb5mQRaWwIO6PwEVBWvoB+xJ78="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "correct horse battery staple",
+  "method": 3,
+  "addLengths": true,
+  "expected": "v0ESeVt5HDdGM6Vo8+jNCTzqblx6unVigl3pcPE5DkA=2c1c"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "correct horse battery staple",
+  "method": 3,
+  "addLengths": false,
+  "expected": "v0ESeVt5HDdGM6Vo8+jNCTzqblx6unVigl3pcPE5DkA="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 1,
+  "addLengths": true,
+  "expected": "RlWuPB3QThp+CFXCA7kuLjk1BVIMWvpkHmAh4B+iJ/8=2c11"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 1,
+  "addLengths": false,
+  "expected": "RlWuPB3QThp+CFXCA7kuLjk1BVIMWvpkHmAh4B+iJ/8="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 2,
+  "addLengths": true,
+  "expected": "rHc9i0MD8a374M9K5C4JVOiZzPuALR1X9IUgdQKSE6g=2c11"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 2,
+  "addLengths": false,
+  "expected": "rHc9i0MD8a374M9K5C4JVOiZzPuALR1X9IUgdQKSE6g="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 3,
+  "addLengths": true,
+  "expected": "5L/Xigeqcy7f6AgwYtB3xOfp4Zp0m3IP25vkoBPRt7Q=2c11"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 3,
+  "addLengths": false,
+  "expected": "5L/Xigeqcy7f6AgwYtB3xOfp4Zp0m3IP25vkoBPRt7Q="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "12345678",
+  "method": 1,
+  "addLengths": true,
+  "expected": "SA9Tmwg46v7DB7TKTE1G3w==1808"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "12345678",
+  "method": 1,
+  "addLengths": false,
+  "expected": "SA9Tmwg46v7DB7TKTE1G3w=="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "12345678",
+  "method": 2,
+  "addLengths": true,
+  "expected": "vrAuX7z+c6NE0KA5Ua3+1w==1808"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "12345678",
+  "method": 2,
+  "addLengths": false,
+  "expected": "vrAuX7z+c6NE0KA5Ua3+1w=="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "12345678",
+  "method": 3,
+  "addLengths": true,
+  "expected": "kOID+tYwqKumrw/EATFliw==1808"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "12345678",
+  "method": 3,
+  "addLengths": false,
+  "expected": "kOID+tYwqKumrw/EATFliw=="
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 1,
+  "addLengths": true,
+  "expected": "k0JQhg0834APL42CP2RRWzOXY34CJAGa6nkYNPUGzfr54a8Lj82fMRO0wV+8n3R64028"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 1,
+  "addLengths": false,
+  "expected": "k0JQhg0834APL42CP2RRWzOXY34CJAGa6nkYNPUGzfr54a8Lj82fMRO0wV+8n3R6"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 2,
+  "addLengths": true,
+  "expected": "fyr593uQ4xeWfzCFW46MoDwLLI6cetqa51VuZCJCQoFIIteQgZ8+EPXvWsmQZ1Pu4028"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 2,
+  "addLengths": false,
+  "expected": "fyr593uQ4xeWfzCFW46MoDwLLI6cetqa51VuZCJCQoFIIteQgZ8+EPXvWsmQZ1Pu"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 3,
+  "addLengths": true,
+  "expected": "uwqYY5MvnqJA3jKpe/SjaAwBPuj9/S5q+eRSo/PPc39cAp8VdktohFzbAO6FgL5k4028"
+ },
+ {
+  "meta": "149182A1B2C3|231XXXK0199999|Plugin Device|WeMo_WW_2.00.11573.PVT-OWRT-Dimmer|Wemo.Dimmer.999|DimmerV1",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 3,
+  "addLengths": false,
+  "expected": "uwqYY5MvnqJA3jKpe/SjaAwBPuj9/S5q+eRSo/PPc39cAp8VdktohFzbAO6FgL5k"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "password1",
+  "method": 1,
+  "addLengths": true,
+  "expected": "2oa0yHZcWn+2Mp631ThfnQ==1809"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "password1",
+  "method": 1,
+  "addLengths": false,
+  "expected": "2oa0yHZcWn+2Mp631ThfnQ=="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "password1",
+  "method": 2,
+  "addLengths": true,
+  "expected": "b71lnouqYld91gfeLckgvQ==1809"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "password1",
+  "method": 2,
+  "addLengths": false,
+  "expected": "b71lnouqYld91gfeLckgvQ=="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "password1",
+  "method": 3,
+  "addLengths": true,
+  "expected": "q+1P3bgMe+D3QIsEdodEsg==1809"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "password1",
+  "method": 3,
+  "addLengths": false,
+  "expected": "q+1P3bgMe+D3QIsEdodEsg=="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "correct horse battery staple",
+  "method": 1,
+  "addLengths": true,
+  "expected": "XLcfXdyl8rcAxIacLxWryix4mB66g/WcbWQq9z0dymg=2c1c"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "correct horse battery staple",
+  "method": 1,
+  "addLengths": false,
+  "expected": "XLcfXdyl8rcAxIacLxWryix4mB66g/WcbWQq9z0dymg="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "correct horse battery staple",
+  "method": 2,
+  "addLengths": true,
+  "expected": "UzbCCO2CiD7WW33Hid+VC0cYLxfRnOJb4oymTPPehQI=2c1c"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "correct horse battery staple",
+  "method": 2,
+  "addLengths": false,
+  "expected": "UzbCCO2CiD7WW33Hid+VC0cYLxfRnOJb4oymTPPehQI="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "correct horse battery staple",
+  "method": 3,
+  "addLengths": true,
+  "expected": "B4smCGyw23YvOEZ80bWzxqGXFojB16O5jD4bmFUDS/Q=2c1c"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "correct horse battery staple",
+  "method": 3,
+  "addLengths": false,
+  "expected": "B4smCGyw23YvOEZ80bWzxqGXFojB16O5jD4bmFUDS/Q="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 1,
+  "addLengths": true,
+  "expected": "FMGXRUgCjbKp8vojLqYpF4zuHWmPLWle/lEwXWis49s=2c11"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 1,
+  "addLengths": false,
+  "expected": "FMGXRUgCjbKp8vojLqYpF4zuHWmPLWle/lEwXWis49s="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 2,
+  "addLengths": true,
+  "expected": "/6ZcLrnlYxNFPckqzDq1OSqF+HoVCDPcsiigS2c8Zdg=2c11"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 2,
+  "addLengths": false,
+  "expected": "/6ZcLrnlYxNFPckqzDq1OSqF+HoVCDPcsiigS2c8Zdg="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 3,
+  "addLengths": true,
+  "expected": "0NHAGH7ZSxFpcl72iR0aZQNSG9JcLP/tB7mSrp86c0w=2c11"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "\u00fcn\u00efc\u00f8d\u00e9-p\u00e4ssw\u00f6rd!",
+  "method": 3,
+  "addLengths": false,
+  "expected": "0NHAGH7ZSxFpcl72iR0aZQNSG9JcLP/tB7mSrp86c0w="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "12345678",
+  "method": 1,
+  "addLengths": true,
+  "expected": "eb7hYb4YJTOjmU14qYQiCQ==1808"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "12345678",
+  "method": 1,
+  "addLengths": false,
+  "expected": "eb7hYb4YJTOjmU14qYQiCQ=="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "12345678",
+  "method": 2,
+  "addLengths": true,
+  "expected": "8eAOvW17eLMvFx54/VMyLA==1808"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "12345678",
+  "method": 2,
+  "addLengths": false,
+  "expected": "8eAOvW17eLMvFx54/VMyLA=="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "12345678",
+  "method": 3,
+  "addLengths": true,
+  "expected": "qpwnVA28FfxtFpHWG0LhXA==1808"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "12345678",
+  "method": 3,
+  "addLengths": false,
+  "expected": "qpwnVA28FfxtFpHWG0LhXA=="
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 1,
+  "addLengths": true,
+  "expected": "YEFJzcGDchceRNZC74zFicRrY4sVO73OtgZHzFRQ5vEDrhn5aX317o8JHB6uUcm44028"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 1,
+  "addLengths": false,
+  "expected": "YEFJzcGDchceRNZC74zFicRrY4sVO73OtgZHzFRQ5vEDrhn5aX317o8JHB6uUcm4"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 2,
+  "addLengths": true,
+  "expected": "9xDbuKrfMo248H2T981XVIZPXldlyulGEGMso7KL9SQxGDE/HsVhCFqps05m2gNd4028"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 2,
+  "addLengths": false,
+  "expected": "9xDbuKrfMo248H2T981XVIZPXldlyulGEGMso7KL9SQxGDE/HsVhCFqps05m2gNd"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 3,
+  "addLengths": true,
+  "expected": "Q+YLcpHbCyjr6duEOLyy1JSlvVKm+JyvzcK+378nOLc7+8QGp9OLYF2mqDEF8Hqs4028"
+ },
+ {
+  "meta": "E89F80A1B2C3|M1XXXXXXX99999|Plugin Device|WEMO_WW_4.00.20111600.PVT-RTOS-SNSV4|Wemo.Mini.999|Socket",
+  "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "method": 3,
+  "addLengths": false,
+  "expected": "Q+YLcpHbCyjr6duEOLyy1JSlvVKm+JyvzcK+378nOLc7+8QGp9OLYF2mqDEF8Hqs"
+ }
+]
