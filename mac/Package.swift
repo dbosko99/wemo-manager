@@ -8,7 +8,7 @@ import PackageDescription
 
 let package = Package(
     name: "WemoManager",
-    platforms: [.macOS(.v15)],
+    platforms: [.macOS(.v14)],
     products: [
         .library(name: "WemoKit", targets: ["WemoKit"]),
         .executable(name: "wemoctl", targets: ["wemoctl"]),

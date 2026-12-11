@@ -19,7 +19,7 @@ devices on your own network.
 
 ## Requirements
 
-macOS 15 (Sequoia) or newer, on Apple Silicon or an Intel Mac from about 2018
+macOS 14 (Sonoma) or newer, on Apple Silicon or an Intel Mac from about 2018
 onward. Codes can be read only from Wemo models with HomeKit built in.
 
 ## Install

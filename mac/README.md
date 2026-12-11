@@ -19,10 +19,10 @@ what matters:
 
 ## Installing
 
-It runs on any Mac with **macOS 15 (Sequoia) or newer**: Apple Silicon, or Intel
+It runs on any Mac with **macOS 14 (Sonoma) or newer**: Apple Silicon, or Intel
 from about 2018 onward.
 
-1. Open `dist/Wemo Manager 1.2.1.dmg` (in this folder).
+1. Open `dist/Wemo Manager 1.3.0.dmg` (in this folder).
 2. Drag **Wemo Manager** onto the **Applications** folder in that window.
 3. Eject the disk image. Keep the `.dmg` somewhere safe as a spare copy.
 4. Open Wemo Manager from Applications or Launchpad.

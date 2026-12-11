@@ -63,7 +63,7 @@ struct BackupView: View {
     }
 
     var autoBackupCard: some View {
-        Card(title: "Automatic Backups", systemImage: "clock.arrow.trianglehead.2.counterclockwise.rotate.90") {
+        Card(title: "Automatic Backups", systemImage: "clock.arrow.circlepath") {
             if let s = model.autoBackupSettings {
                 HStack(spacing: 8) {
                     Image(systemName: s.lastError.isEmpty ? "checkmark.circle.fill" : "exclamationmark.triangle.fill").foregroundStyle(s.lastError.isEmpty ? Color.green : Color.orange)
@@ -392,7 +392,7 @@ struct AutoBackupSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Label("Turn On Automatic Backups", systemImage: "clock.arrow.trianglehead.2.counterclockwise.rotate.90")
+            Label("Turn On Automatic Backups", systemImage: "clock.arrow.circlepath")
                 .font(.title3.weight(.semibold))
             Text("Choose a backup password. You'll need it to restore, on this Mac or another one. Write it down somewhere safe: without it the backups can't be opened.")
                 .foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)

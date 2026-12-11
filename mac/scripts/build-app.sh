@@ -8,13 +8,13 @@ cd "$(dirname "$0")/.."
 
 APP_NAME="Wemo Manager"            # the name people see; also change Brand.appName in Sources/WemoManagerApp/Brand.swift
 APP="dist/${APP_NAME}.app"
-VERSION="1.2.1"
-BUILD="6"
+VERSION="1.3.0"
+BUILD="7"
 BUNDLE_ID="com.wemomanager.mac"   # keep this the same: macOS ties permissions to it
 
 echo "Building universal release binary (Apple Silicon + Intel)…"
 # Ignore the "x86_64 is deprecated" warning: it refers to the build machine's
-# macOS, not the app's minimum (macOS 15, checked below).
+# macOS, not the app's minimum (macOS 14, checked below).
 LOG="$(mktemp)"
 if ! swift build -c release --arch arm64 --arch x86_64 --product WemoManager >"$LOG" 2>&1; then
   cat "$LOG" >&2; echo "Build failed." >&2; exit 1
@@ -25,9 +25,9 @@ ARCHS="$(lipo -archs "$BIN")"
 [[ "$ARCHS" == *x86_64* && "$ARCHS" == *arm64* ]] || { echo "Expected a universal binary, got: $ARCHS" >&2; exit 1; }
 for a in x86_64 arm64; do
   MINOS="$(vtool -arch "$a" -show-build "$BIN" | awk '/minos/ {print $2}')"
-  [[ "$MINOS" == "15.0" ]] || { echo "$a slice needs macOS $MINOS, expected 15.0" >&2; exit 1; }
+  [[ "$MINOS" == "14.0" ]] || { echo "$a slice needs macOS $MINOS, expected 14.0" >&2; exit 1; }
 done
-echo "Universal binary OK: $ARCHS, macOS 15.0 or later."
+echo "Universal binary OK: $ARCHS, macOS 14.0 or later."
 
 echo "Assembling app bundle…"
 rm -rf "$APP"
@@ -59,7 +59,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>CFBundleShortVersionString</key><string>${VERSION}</string>
   <key>CFBundleVersion</key><string>${BUILD}</string>
   <key>CFBundleIconFile</key><string>AppIcon</string>
-  <key>LSMinimumSystemVersion</key><string>15.0</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
   <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
   <key>NSHighResolutionCapable</key><true/>
   <key>NSPrincipalClass</key><string>NSApplication</string>
